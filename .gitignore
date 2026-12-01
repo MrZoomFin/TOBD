@@ -1,2 +1,6 @@
 .idea
 /data/
+
+# Черновик объединения альтернативных источников
+/coursework_sources_merge.ipynb
+
